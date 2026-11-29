@@ -59,6 +59,14 @@ Pico 2 W (MicroPython) ──TCP:5007──▶ Host (Python client) → vbatt_lo
 
 ---
 
+## KiCad carrier PCB
+
+Revision A transfers the breadboard divider to a two-layer, through-hole carrier for a socketed Raspberry Pi Pico 2 W. It has rounded corners, a labelled BATT sense terminal and a routed opening beneath the Wi-Fi antenna. The Pico receives power through its own USB connector.
+
+[Carrier project, assembly guide and fabrication files](hardware/pico-2-w-carrier/README.md)
+
+---
+
 ## Wiring
 
 Choose **one single breadboard row** as the **ADC node** and place all of these into that row:
