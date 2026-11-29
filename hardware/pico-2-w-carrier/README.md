@@ -2,6 +2,8 @@
 
 A socketed Raspberry Pi Pico 2 W measures the voltage across the AEM00941 evaluation board’s BATT terminals. The carrier replaces the logger breadboard and its jumpers. The harvester and 5 F supercapacitor stay on the external rig. The Pico takes power through its own micro-USB socket.
 
+[Download the editable KiCad project ZIP](https://github.com/Pealie/thin-pod-logger/raw/refs/heads/main/hardware/pico-2-w-carrier/downloads/thin-pod-logger-rev-a-kicad.zip). Extract the whole ZIP and open `thin-pod-logger.kicad_pro` from the extracted folder. The separate fabrication ZIP contains the Gerber layers and drill data.
+
 ![Component side of the carrier](drawings/carrier-top.png)
 
 | File | Purpose |
