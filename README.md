@@ -65,6 +65,8 @@ Revision A transfers the breadboard divider to a two-layer, through-hole carrier
 
 [Download the editable KiCad project ZIP](https://github.com/Pealie/thin-pod-logger/raw/refs/heads/main/hardware/pico-2-w-carrier/downloads/thin-pod-logger-rev-a-kicad.zip) | [Carrier project, assembly guide and fabrication files](hardware/pico-2-w-carrier/README.md)
 
+The optional [Revision C DIL socket frame](hardware/pico-2-w-carrier/socket-rev-c/) holds the two 1 × 20 female headers on the Revision A carrier. [Download the print and CAD package](https://github.com/Pealie/thin-pod-logger/raw/refs/heads/main/hardware/pico-2-w-carrier/downloads/Pico2W_DIL_C.zip) or read the [assembly and test guide](hardware/pico-2-w-carrier/socket-rev-c/Pico2W_DIL_C_guide.pdf). Physical retention testing is pending.
+
 ---
 
 ## Wiring

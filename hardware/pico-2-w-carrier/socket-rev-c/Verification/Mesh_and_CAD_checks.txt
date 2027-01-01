@@ -1,0 +1,22 @@
+Pico 2 W DIL-style socket carrier | Rev C | Digital checks, nominal mm
+Reference configuration: 2.54 x 51.18 x 8.50 housing. All checks in this file are geometric.
+An imposed deflection illustrates fit. No force, heat, fatigue, RF or print result is implied.
+
+01_Fit_coupon_C.stl | 1 closed, oriented solid | 9.378 x 41.350 x 6.800 | 1508.25 mm^3
+02_Socket_frame_C.stl | 1 closed, oriented solid | 28.897 x 41.350 x 6.800 | 3761.87 mm^3
+03_Height_shim_C_print_two.stl | 1 closed, oriented solid | 8.000 x 2.800 x 0.800 | 17.92 mm^3
+Assembly reference only | 1 closed, oriented solid | 29.224 x 41.350 x 6.800 | 3760.42 mm^3
+Nominal 15.240 inner span and 2.540 mouldings give 17.780 row centres.
+Coupon and outer right contact faces match every 0.25 from -13 to +21.75.
+Frame STL print orientation verified as an X reflection of the top-down profile. The pocket opens upwards.
+Frame to central 14 x 9 antenna rectangle: 2.500 minimum in plan.
+Imposed nominal opening: header/frame overlap below 0.0001 mm^2 per side (mesh tolerance).
+Inner edges of the two socket strips clear the lateral antenna boundary by 0.620 nominal.
+Two rows of 20 nominal openings (1.02 square envelope). First-to-last centres 48.260.
+All 40 clear printed material. Tails have no printed floor. Top/bottom setback 0.800/0.900.
+8 x 2.8 x 0.8 seating shims fit within both bridges, centred at Y +23.10 and -11.70.
+STEP unloaded frame re-imported as one valid solid. Volume matches STL within 0.01 mm^3.
+Reference STEP re-imported. 43 valid solids (opened frame, two housings, 40 schematic tails).
+
+Scope: default bodies centred on tail rows. STEP profiles retain the OpenSCAD polygon facets.
+The installed envelope assumes a deflected shape, not an elastic solution. Thin-Pod clearances are reported separately.

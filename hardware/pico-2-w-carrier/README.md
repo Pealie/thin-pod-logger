@@ -53,6 +53,16 @@ R1 is the 1.00 MΩ upper leg. R2 and R3 in series give the breadboard’s 660 k�
 
 Fit R1–R3 and C1 first. Align both sockets with a loose header jig before soldering all forty pins. Fit J1 with its wire openings towards the marked board edge. Align the Pico’s USB end with the USB legend and its antenna with the cut-out. Keep wiring, metal fixings and the enclosure clear of the antenna opening. [Pico 2 W mechanical drawing and antenna guidance, §§2.1–2.2.1](https://datasheets.raspberrypi.com/picow/pico-2-w-datasheet.pdf)
 
+## Optional 3D-printed DIL socket frame
+
+The [Revision C frame](socket-rev-c/) holds two 1 × 20 female headers at 17.78 mm row spacing for assembly on this Revision A PCB. The tails solder directly to the board. The metal contacts retain the removable Pico.
+
+[Complete Revision C package](https://github.com/Pealie/thin-pod-logger/raw/refs/heads/main/hardware/pico-2-w-carrier/downloads/Pico2W_DIL_C.zip) · [Print and assembly guide](socket-rev-c/Pico2W_DIL_C_guide.pdf) · [Fit coupon](socket-rev-c/Print/01_Fit_coupon_C.stl) · [3MF print plate](socket-rev-c/Print/Pico2W_DIL_C_plate.3mf) · [Editable CAD](socket-rev-c/CAD/) · [Verification records](socket-rev-c/Verification/)
+
+![Revision C frame in print orientation on the left and fitted with both socket strips on the right](drawings/Pico2W_DIL_C_preview.png)
+
+**Prototype status.** CAD checks give 0.80 mm nominal clearance above C1. Print the coupon first, then the frame with the recess facing up. Turn the frame over for installation so the recess faces C1. Before soldering, verify at least 0.50 mm clearance above the installed capacitor and free entry of all 40 tails. The retention results are simulations. The [bench record](socket-rev-c/Bench_record_C_vs_A.csv) is blank pending physical tests.
+
 ## Design verification
 
 KiCad 9.0.2 checked a fresh copy of the project and its local libraries. Electrical rules reported zero errors and warnings. PCB design rules reported zero violations, zero unconnected pads and zero schematic-parity issues. A separate comparison against the documented breadboard circuit matched all four named nets and the 31 unused Pico header pins in both the schematic and the PCB.

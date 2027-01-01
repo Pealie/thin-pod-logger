@@ -1,0 +1,12 @@
+Geometries in cache: 1
+Geometry cache size in bytes: 206360
+CGAL Polyhedrons in cache: 0
+CGAL cache size in bytes: 0
+Total rendering time: 0:00:00.671
+   Top level object is a 3D object:
+   Facets:       2864
+OpenSCAD 3MF round trip: 3 closed parts
+ extents [28.89722 41.34999  6.8    ] mm, volume 3761.87 mm^3, base z 0.0
+ extents [8.  2.8 0.8] mm, volume 17.92 mm^3, base z 0.0
+ extents [8.  2.8 0.8] mm, volume 17.92 mm^3, base z 0.0
+Verified quantities, mesh volumes, separation > 5 mm, Z = 0 and nominal sizes.

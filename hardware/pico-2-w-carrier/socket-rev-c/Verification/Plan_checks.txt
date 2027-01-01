@@ -1,0 +1,30 @@
+Thin-Pod logger and Pico 2 W socket retainer C | Nominal measurements in mm
+Source   https://github.com/Pealie/thin-pod-logger/tree/dd0e2cdac2445f4b6a46db13131017b0b6365272/hardware/pico-2-w-carrier
+PCB blob    a20114c99f35d5260291dd947bfa1703000b5f51
+PCB SHA256  47f59fdd93a4797573c55083530f22f6c209ec8ef94ad6729d9a78c49448c63e
+Fab SHA256  7d0def29db00a5d7f82c8c3ea6dd8d19e5f000a164ce723db35e7bbd43fdc0b2
+PTH 50 match
+NPTH 4 match
+Gerber end points of all 16 edges match. PCB ZIP matches direct board: True
+U1 XY centre (KiCad) 110.89 92.53
+Loaded frame, min X, min Y, max X, max Y (96.54987, 65.18001, 125.77429, 106.53)
+With sockets, min X, min Y, max X, max Y (96.54987, 65.18001, 125.77429, 118.12)
+C1 body XY box (122.75, 90.01, 127.75, 92.51)
+Plan distances from KiCad F.Courtyard, then F.Fab or drill centre
+Part   Frame-court   Unit-court   Frame-body/axis   Unit-body/axis
+ H1       0.75274      0.75274          4.20274          4.20274
+ H2      13.32221     13.32221         16.77216         16.77216
+ H3       7.19958      2.78000         10.64953          6.23000
+ H4      16.90171     16.90171         20.35171         20.35171
+ R1       1.77786      1.77786          2.83510          2.83510
+ R2       2.85572      2.85572          3.93460          3.93460
+ R3       3.31809      3.31809          4.37509          4.37509
+ J1       8.81571      8.81571          9.32571          9.32571
+H1 centred 6.00 mm diameter disc, lateral clearance 1.20274
+USB Cable zone | frame 0.90001 | complete unit 0.90001
+Pico antenna 14 x 9 | frame 2.5 | complete unit 0.62
+USB end of PCB | frame 0.18001 | complete unit 0.18001
+Assembly minimum distance to the entire Edge.Cuts outline 0.18001
+C1 intentionally underneath right arm in plan. Gap to right socket 1.700. See 3D clearance results.
+Nominal C1 and frame overlap in plan only (122.75, 90.01, 125.68297536355901, 92.51)
+All listed planar checks passed.

@@ -1,0 +1,54 @@
+Thin-Pod logger carrier A | Socket C | Installed STEP and PCB | All lengths in mm
+Source https://github.com/Pealie/thin-pod-logger/tree/dd0e2cdac2445f4b6a46db13131017b0b6365272/hardware/pico-2-w-carrier
+Board SHA256 47f59fdd93a4797573c55083530f22f6c209ec8ef94ad6729d9a78c49448c63e
+Fab   SHA256 7d0def29db00a5d7f82c8c3ea6dd8d19e5f000a164ce723db35e7bbd43fdc0b2
+Drill data PTH 50 match the board file exactly.
+Drill data NPTH 4 match the board file exactly.
+Gerber endpoint list matched all 16 board edges. Board archive and PCB file agree.
+XY origin at U1 drill centroid in KiCad coordinates 110.89 92.53. +Y towards USB, +Z above PCB.
+Analytic PCB with 54 holes and routed antenna cut-out, thickness 1.60, bare top Z=0.
+Assembly STEP SHA256 67f4e01bbfd898f6a7409d5089d8804dc98e902484d5695c36455e81d23b0c00
+Installed frame Z 0.9000 to 7.7000   sockets Z 0.0000 to 8.5000
+All 40 nominal tails centred on the 1.00 diameter drills within 0.00001.
+Tails to drill walls       0.130913 gap     0.000000 cubic mm common
+Frame to board             0.900000 gap     0.000000 cubic mm common
+Sockets to board           0.000000 gap     0.000000 cubic mm common
+
+Fixings       Gap to unit, centred 6.00 diameter x 8.50 high gauge     6.90 courtyard
+H1                         1.20274                                          0.75274
+H2                        13.77216                                         13.32216
+H3                         3.23000                                          2.78000
+H4                        17.35171                                         16.90171
+
+Projected horizontal contact overlap of header and frame 0.00001729 square mm (STEP tessellation).
+Plan boundaries       Frame      Complete unit
+USB cable zone         0.90001         0.90001
+PCB copper exclusion   0.87000         0.37000
+Pico 14 x 9 antenna    2.50000         0.62000
+USB end inside PCB     0.18001         0.18001
+Minimum to routed board edge, including antenna slot in plan 0.18001
+
+Distances to actual KiCad STEP shapes and to above-board rectangular prisms enclosing each shape.
+               KiCad STEP               Bounding prism           Prism dimensions
+Part       frame     assembly          frame     assembly        X  x  Y  x  Z
+C1        0.80000     0.80000        0.80000     0.80000       5.000 x 2.500 x 5.100
+J1        9.32571     9.32571        9.32571     9.32571       9.800 x 10.900 x 13.800
+R1        2.61979     2.61979        2.55041     2.55041       8.220 x 2.500 x 2.500
+R2        3.96750     3.96750        3.64493     3.64493       8.220 x 2.500 x 2.500
+R3        4.18083     4.18083        4.07522     4.07522       8.220 x 2.500 x 2.500
+
+C1 STEP and prism overlap volumes with frame 0.000000 and 0.000000 cubic mm.
+Nearest pair in socket coordinates, assembly (11.8600,   0.0200,  5.9000) and C1 prism (11.8600,   0.0200,  5.1000).
+Socket housing to C1 prism 1.70000. C1 prism to printed frame 0.80000.
+Above C1 footprint, lowest frame Z 5.90000 and direct vertical gap 0.80000 to top at Z 5.10000.
+Vertical height limit alone for a 0.50 gap is 5.40000 when exactly aligned. Check side clearance separately.
+
+KiCad component-file digests (SHA256)
+7d12adb68ab129e45af16ec2557a388c93aae06b4b52bc45238c17d6e4b76f49  C1  C_Disc_D5.0mm_W2.5mm_P2.50mm.step
+3c8f003aeeebf93eb2d44c42785d3aef9cd3b528671ecdf222edad47edada387  J1  TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.step
+46710ac36957e4073ef7e80153823ef7db1ea12932074cb71f43bc4b476a74dc  R1-R3  R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step
+
+Fixture STEP reimported with 53 valid solids. Frame-to-C1 prism clearance confirmed.
+Fixture SHA256 dec2a96b6b7ba8a005d874725b940a289e3188175724d588ce376f2fe8bbf9fd
+PASS | Nominal CAD fit. Component envelopes and cylinders are clearance gauges.
+Checks assume the prescribed opening. Actual installed heights, distortions, hardware and plug need a bench check.

@@ -1,0 +1,79 @@
+02_Socket_frame.stl left 0.48 0.6 nodes 14094 thickness 4.8
+elements 20720 DOF 42090 assembly s 0.51
+factor s 2.37
+3D free-roll contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.0010271  0.0026534  0.       ] N/E*1e6 grip 140.8087 tip 0.0 contacts 75 pad Y -10.3617 C1 deltaZ envelope [-0.00018  0.00041] s 5.74
+tip/USB/roll [ 0.4989729 -0.0333567  0.       ] N/E*1e6 grip 228.8261 tip 156.0561 contacts 18 pad Y -10.3617 C1 deltaZ envelope [-0.00031  0.00065] s 6.06
+3D upright contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.0010271  0.0026534  0.       ] N/E*1e6 grip 140.8087 tip 0.0 contacts 75 pad Y -10.3617 C1 deltaZ envelope [-0.00018  0.00041] s 6.1
+tip/USB/roll [ 0.4989729 -0.0333567  0.       ] N/E*1e6 grip 228.8261 tip 156.0561 contacts 18 pad Y -10.3617 C1 deltaZ envelope [-0.00031  0.00065] s 6.14
+
+02_Socket_frame_C.stl left 0.48 0.6 nodes 19560 thickness 6.8
+elements 30129 DOF 58425 assembly s 0.42
+factor s 4.64
+3D free-roll contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.001234  0.003239 -0.      ] N/E*1e6 grip 209.0364 tip -0.0 contacts 108 pad Y -10.4 C1 deltaZ envelope [-0.00014  0.00041] s 10.36
+tip/USB/roll [ 0.498766  -0.0326476 -0.       ] N/E*1e6 grip 303.9993 tip 207.7561 contacts 20 pad Y -10.4 C1 deltaZ envelope [-0.00021  0.00058] s 10.69
+3D upright contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.001234  0.003239  0.      ] N/E*1e6 grip 209.0364 tip -0.0 contacts 108 pad Y -10.4 C1 deltaZ envelope [-0.00014  0.00041] s 10.75
+tip/USB/roll [ 0.498766  -0.0326476  0.       ] N/E*1e6 grip 303.9993 tip 207.7561 contacts 20 pad Y -10.4 C1 deltaZ envelope [-0.00021  0.00058] s 10.79
+
+02_Socket_frame.stl right 0.48 0.6 nodes 13986 thickness 4.8
+elements 20824 DOF 41766 assembly s 0.38
+factor s 1.62
+3D free-roll contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.0009994  0.0025694  0.       ] N/E*1e6 grip 142.2031 tip -0.0 contacts 77 pad Y -10.3617 C1 deltaZ envelope [-0.00018  0.00041] s 4.66
+tip/USB/roll [ 0.4990006 -0.0334149  0.       ] N/E*1e6 grip 231.0936 tip 157.6026 contacts 18 pad Y -10.3617 C1 deltaZ envelope [-0.0003   0.00066] s 4.95
+3D upright contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.0009994  0.0025694  0.       ] N/E*1e6 grip 142.2031 tip -0.0 contacts 77 pad Y -10.3617 C1 deltaZ envelope [-0.00018  0.00041] s 4.99
+tip/USB/roll [ 0.4990006 -0.0334149  0.       ] N/E*1e6 grip 231.0936 tip 157.6026 contacts 18 pad Y -10.3617 C1 deltaZ envelope [-0.0003   0.00066] s 5.02
+
+02_Socket_frame_C.stl right 0.48 0.6 nodes 19334 thickness 6.8
+elements 29897 DOF 57747 assembly s 0.33
+factor s 3.35
+3D free-roll contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-1.1814e-03  3.1253e-03  3.6500e-05] N/E*1e6 grip 221.6736 tip -0.0 contacts 92 pad Y -10.4 C1 deltaZ envelope [-0.00017  0.0009 ] s 8.45
+tip/USB/roll [ 0.4988186 -0.0291986  0.0011351] N/E*1e6 grip 322.1345 tip 220.1498 contacts 13 pad Y -10.4 C1 deltaZ envelope [-0.00176  0.00222] s 8.59
+3D upright contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.0011867  0.0030795  0.       ] N/E*1e6 grip 221.6914 tip 0.0 contacts 109 pad Y -10.4 C1 deltaZ envelope [-0.00014  0.00099] s 10.39
+tip/USB/roll [ 0.4988133 -0.0327725  0.       ] N/E*1e6 grip 322.4072 tip 220.3362 contacts 16 pad Y -10.4 C1 deltaZ envelope [-0.00025  0.00139] s 10.71
+
+02_Socket_frame.stl left 0.36 0.5 nodes 28820 thickness 4.8
+elements 45750 DOF 86160 assembly s 0.59
+factor s 5.42
+3D free-roll contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.001004   0.0025932 -0.       ] N/E*1e6 grip 136.0804 tip -0.0 contacts 117 pad Y -10.3617 C1 deltaZ envelope [-0.00019  0.00041] s 15.17
+tip/USB/roll [ 0.498996  -0.0333729 -0.       ] N/E*1e6 grip 221.1468 tip 150.819 contacts 20 pad Y -10.3617 C1 deltaZ envelope [-0.00032  0.00066] s 15.91
+3D upright contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.001004   0.0025932  0.       ] N/E*1e6 grip 136.0804 tip 0.0 contacts 117 pad Y -10.3617 C1 deltaZ envelope [-0.00019  0.00041] s 15.98
+tip/USB/roll [ 0.498996  -0.0333729  0.       ] N/E*1e6 grip 221.1468 tip 150.819 contacts 20 pad Y -10.3617 C1 deltaZ envelope [-0.00032  0.00066] s 16.05
+
+02_Socket_frame_C.stl left 0.36 0.5 nodes 41220 thickness 6.8
+elements 67956 DOF 123252 assembly s 0.72
+factor s 13.19
+3D free-roll contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.0011729  0.0030828  0.       ] N/E*1e6 grip 195.4158 tip 0.0 contacts 166 pad Y -10.4 C1 deltaZ envelope [-0.00013  0.00039] s 40.01
+tip/USB/roll [ 0.4988271 -0.0326939  0.       ] N/E*1e6 grip 284.2014 tip 194.226 contacts 25 pad Y -10.4 C1 deltaZ envelope [-0.00021  0.00056] s 41.54
+3D upright contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.0011729  0.0030828  0.       ] N/E*1e6 grip 195.4158 tip 0.0 contacts 166 pad Y -10.4 C1 deltaZ envelope [-0.00013  0.00039] s 41.69
+tip/USB/roll [ 0.4988271 -0.0326939  0.       ] N/E*1e6 grip 284.2014 tip 194.226 contacts 25 pad Y -10.4 C1 deltaZ envelope [-0.00021  0.00056] s 41.84
+
+02_Socket_frame.stl right 0.36 0.5 nodes 28853 thickness 4.8
+elements 46180 DOF 86259 assembly s 0.85
+factor s 6.01
+3D free-roll contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.0009776  0.0025138 -0.       ] N/E*1e6 grip 137.5216 tip 0.0 contacts 117 pad Y -10.3617 C1 deltaZ envelope [-0.00019  0.00042] s 16.81
+tip/USB/roll [ 0.4990224 -0.0334348 -0.       ] N/E*1e6 grip 223.4894 tip 152.4166 contacts 22 pad Y -10.3617 C1 deltaZ envelope [-0.00032  0.00067] s 17.71
+3D upright contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.0009776  0.0025138  0.       ] N/E*1e6 grip 137.5216 tip 0.0 contacts 117 pad Y -10.3617 C1 deltaZ envelope [-0.00019  0.00042] s 17.78
+tip/USB/roll [ 0.4990224 -0.0334348  0.       ] N/E*1e6 grip 223.4894 tip 152.4166 contacts 22 pad Y -10.3617 C1 deltaZ envelope [-0.00032  0.00067] s 17.86
+
+02_Socket_frame_C.stl right 0.36 0.5 nodes 40858 thickness 6.8
+elements 67412 DOF 122166 assembly s 0.97
+factor s 13.39
+3D free-roll contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-1.1215e-03  2.9681e-03  3.4700e-05] N/E*1e6 grip 208.7213 tip -0.0 contacts 146 pad Y -10.4 C1 deltaZ envelope [-0.00014  0.00086] s 35.03
+tip/USB/roll [ 0.4988785 -0.0291777  0.0011667] N/E*1e6 grip 303.3083 tip 207.2839 contacts 17 pad Y -10.4 C1 deltaZ envelope [-0.00175  0.0023 ] s 35.76
+3D upright contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.0011265  0.002924   0.       ] N/E*1e6 grip 208.7374 tip 0.0 contacts 171 pad Y -10.4 C1 deltaZ envelope [-0.00011  0.00095] s 43.12
+tip/USB/roll [ 0.4988735 -0.0328141  0.       ] N/E*1e6 grip 303.5796 tip 207.4693 contacts 19 pad Y -10.4 C1 deltaZ envelope [-0.00021  0.00133] s 43.96

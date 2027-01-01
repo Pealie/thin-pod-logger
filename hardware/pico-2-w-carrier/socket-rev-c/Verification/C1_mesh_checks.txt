@@ -1,0 +1,12 @@
+C1 vertical clearance | Independent STL checks, all values in mm
+Nominal U1-local C1 prism X 11.86 to 16.86, Y 0.02 to 2.52, Z 0.00 to 5.10.
+Opening the jaws is a prescribed in-plane deformation. Z=0 at board surface.
+02_Socket_frame_C.stl | unloaded, turned to installed orientation | SHA256 fbbeb8e1cffdee2a111cafa0230b072a60d045905c57dcc94d9165242c1ffc29
+Prism expanded in XY by 0.00 per side, frame underside 5.9000, frame above cut 1.8000, gap 0.8000
+Prism expanded in XY by 0.50 per side, frame underside 5.9000, frame above cut 1.8000, gap 0.8000
+Prism expanded in XY by 1.00 per side, frame underside 5.9000, frame above cut 1.8000, gap 0.8000
+loaded.stl | nominal imposed opening | SHA256 4a5f29fc4c1846f1950f0be9a706d0cf67a2d094e3a3c53fa557a5dcf50ef9b4
+Prism expanded in XY by 0.00 per side, frame underside 5.9000, frame above cut 1.8000, gap 0.8000
+Prism expanded in XY by 0.50 per side, frame underside 5.9000, frame above cut 1.8000, gap 0.8000
+Prism expanded in XY by 1.00 per side, frame underside 5.9000, frame above cut 1.8000, gap 0.8000
+This clips the mesh to each vertical prism. Expansion tests calculate vertical gaps and do not model printed tolerances.

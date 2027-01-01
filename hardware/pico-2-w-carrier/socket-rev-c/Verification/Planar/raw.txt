@@ -1,0 +1,170 @@
+Side left width 2.54 mesh 0.2
+A 0.2 vertices 7829 triangles 14606 contacts 366
+ends [0. 0.] tipforce x1E6 [  21.555 -672.446] outer N/E x1E6 130.663 inner 781.554 pad Y -10.3617
+ends [-0.00099  0.00257] tipforce x1E6 [-0.  0.] outer N/E x1E6 129.475 inner 129.475 pad Y -10.3617
+ends [ 0.04901 -0.00278] tipforce x1E6 [93.73  0.  ] outer N/E x1E6 137.438 inner 43.707 pad Y -10.3617
+ends [ 0.09901 -0.00618] tipforce x1E6 [99.26 -0.  ] outer N/E x1E6 145.545 inner 46.285 pad Y -10.3617
+ends [ 0.24901 -0.0164 ] tipforce x1E6 [115.848  -0.   ] outer N/E x1E6 169.869 inner 54.021 pad Y -10.3617
+ends [ 0.49901 -0.03342] tipforce x1E6 [143.495   0.   ] outer N/E x1E6 210.408 inner 66.913 pad Y -10.3617
+ends [ 0.99901 -0.06747] tipforce x1E6 [198.79   0.  ] outer N/E x1E6 291.486 inner 92.697 pad Y -10.3617
+C 0.2 vertices 8301 triangles 15543 contacts 373
+ends [0. 0.] tipforce x1E6 [  -14.701 -1112.851] outer N/E x1E6 172.362 inner 1299.913 pad Y -10.4
+ends [-0.00107  0.00283] tipforce x1E6 [-0. -0.] outer N/E x1E6 171.001 inner 171.001 pad Y -10.4
+ends [ 0.04893 -0.0029 ] tipforce x1E6 [122.056  -0.   ] outer N/E x1E6 178.599 inner 56.543 pad Y -10.4
+ends [ 0.09893 -0.00622] tipforce x1E6 [127.38  -0.  ] outer N/E x1E6 186.389 inner 59.009 pad Y -10.4
+ends [ 0.24893 -0.01618] tipforce x1E6 [143.351  -0.   ] outer N/E x1E6 209.758 inner 66.407 pad Y -10.4
+ends [ 0.49893 -0.03278] tipforce x1E6 [169.969  -0.   ] outer N/E x1E6 248.707 inner 78.738 pad Y -10.4
+ends [ 0.99893 -0.06597] tipforce x1E6 [223.205   0.   ] outer N/E x1E6 326.605 inner 103.4 pad Y -10.4
+Side right width 2.54 mesh 0.2
+A 0.2 vertices 7898 triangles 14782 contacts 366
+ends [0. 0.] tipforce x1E6 [  24.95  -631.623] outer N/E x1E6 132.166 inner 738.839 pad Y -10.3617
+ends [-0.00095  0.00243] tipforce x1E6 [-0.  0.] outer N/E x1E6 131.073 inner 131.073 pad Y -10.3617
+ends [ 0.04905 -0.00282] tipforce x1E6 [94.892  0.   ] outer N/E x1E6 139.14 inner 44.249 pad Y -10.3617
+ends [ 0.09905 -0.00623] tipforce x1E6 [100.489  -0.   ] outer N/E x1E6 147.348 inner 46.859 pad Y -10.3617
+ends [ 0.24905 -0.01645] tipforce x1E6 [117.282   0.   ] outer N/E x1E6 171.972 inner 54.689 pad Y -10.3617
+ends [ 0.49905 -0.03349] tipforce x1E6 [145.271   0.   ] outer N/E x1E6 213.011 inner 67.741 pad Y -10.3617
+ends [ 0.99905 -0.06756] tipforce x1E6 [201.247   0.   ] outer N/E x1E6 295.09 inner 93.843 pad Y -10.3617
+C 0.2 vertices 8698 triangles 16366 contacts 373
+ends [0. 0.] tipforce x1E6 [ 4.600000e-02 -1.027038e+03] outer N/E x1E6 187.303 inner 1214.294 pad Y -10.4
+ends [-0.00102  0.00266] tipforce x1E6 [0. 0.] outer N/E x1E6 186.021 inner 186.021 pad Y -10.4
+ends [ 0.04898 -0.003  ] tipforce x1E6 [132.779  -0.   ] outer N/E x1E6 194.289 inner 61.51 pad Y -10.4
+ends [ 0.09898 -0.00632] tipforce x1E6 [138.57  -0.  ] outer N/E x1E6 202.762 inner 64.193 pad Y -10.4
+ends [ 0.24898 -0.01629] tipforce x1E6 [155.943   0.   ] outer N/E x1E6 228.184 inner 72.241 pad Y -10.4
+ends [ 0.49898 -0.0329 ] tipforce x1E6 [184.898   0.   ] outer N/E x1E6 270.552 inner 85.654 pad Y -10.4
+ends [ 0.99898 -0.06613] tipforce x1E6 [242.808  -0.   ] outer N/E x1E6 355.29 inner 112.481 pad Y -10.4
+Side left width 2.49 mesh 0.12
+A 0.12 vertices 21484 triangles 41213 contacts 606
+ends [0. 0.] tipforce x1E6 [  19.319 -602.859] outer N/E x1E6 117.592 inner 701.132 pad Y -10.3617
+ends [-0.0009   0.00235] tipforce x1E6 [0. 0.] outer N/E x1E6 116.521 inner 116.521 pad Y -10.3617
+ends [ 0.0491  -0.00284] tipforce x1E6 [84.855  0.   ] outer N/E x1E6 124.423 inner 39.568 pad Y -10.3617
+ends [ 0.0991  -0.00625] tipforce x1E6 [90.334  0.   ] outer N/E x1E6 132.457 inner 42.123 pad Y -10.3617
+ends [ 0.2491  -0.01646] tipforce x1E6 [106.771   0.   ] outer N/E x1E6 156.56 inner 49.788 pad Y -10.3617
+ends [ 0.4991  -0.03349] tipforce x1E6 [134.167   0.   ] outer N/E x1E6 196.731 inner 62.563 pad Y -10.3617
+ends [ 0.9991  -0.06754] tipforce x1E6 [188.96   0.  ] outer N/E x1E6 277.073 inner 88.113 pad Y -10.3617
+C 0.12 vertices 22751 triangles 43757 contacts 622
+ends [0. 0.] tipforce x1E6 [  -13.674 -1018.323] outer N/E x1E6 157.37 inner 1189.367 pad Y -10.4
+ends [-0.00098  0.00259] tipforce x1E6 [0. 0.] outer N/E x1E6 156.145 inner 156.145 pad Y -10.4
+ends [ 0.04902 -0.00294] tipforce x1E6 [111.801  -0.   ] outer N/E x1E6 163.593 inner 51.792 pad Y -10.4
+ends [ 0.09902 -0.00626] tipforce x1E6 [117.01  -0.  ] outer N/E x1E6 171.214 inner 54.205 pad Y -10.4
+ends [ 0.24902 -0.01622] tipforce x1E6 [132.635   0.   ] outer N/E x1E6 194.078 inner 61.443 pad Y -10.4
+ends [ 0.49902 -0.03281] tipforce x1E6 [158.676   0.   ] outer N/E x1E6 232.183 inner 73.507 pad Y -10.4
+ends [ 0.99902 -0.066  ] tipforce x1E6 [210.76  -0.  ] outer N/E x1E6 308.394 inner 97.635 pad Y -10.4
+Side right width 2.49 mesh 0.12
+A 0.12 vertices 21690 triangles 41695 contacts 606
+ends [0. 0.] tipforce x1E6 [  22.535 -566.278] outer N/E x1E6 118.998 inner 662.742 pad Y -10.3617
+ends [-0.00086  0.00221] tipforce x1E6 [0. 0.] outer N/E x1E6 118.018 inner 118.018 pad Y -10.3617
+ends [ 0.04914 -0.00288] tipforce x1E6 [85.95  0.  ] outer N/E x1E6 126.029 inner 40.079 pad Y -10.3617
+ends [ 0.09914 -0.00629] tipforce x1E6 [91.5  0. ] outer N/E x1E6 134.167 inner 42.667 pad Y -10.3617
+ends [ 0.24914 -0.01651] tipforce x1E6 [108.149   0.   ] outer N/E x1E6 158.579 inner 50.43 pad Y -10.3617
+ends [ 0.49914 -0.03355] tipforce x1E6 [135.897   0.   ] outer N/E x1E6 199.267 inner 63.37 pad Y -10.3617
+ends [ 0.99914 -0.06763] tipforce x1E6 [191.393  -0.   ] outer N/E x1E6 280.641 inner 89.248 pad Y -10.3617
+C 0.12 vertices 23873 triangles 46060 contacts 622
+ends [0. 0.] tipforce x1E6 [ 1.00000e-02 -9.38081e+02] outer N/E x1E6 171.057 inner 1109.128 pad Y -10.4
+ends [-0.00094  0.00244] tipforce x1E6 [-0.  0.] outer N/E x1E6 169.906 inner 169.906 pad Y -10.4
+ends [ 0.04906 -0.00303] tipforce x1E6 [121.656  -0.   ] outer N/E x1E6 178.014 inner 56.357 pad Y -10.4
+ends [ 0.09906 -0.00635] tipforce x1E6 [127.323   0.   ] outer N/E x1E6 186.306 inner 58.983 pad Y -10.4
+ends [ 0.24906 -0.01632] tipforce x1E6 [144.325  -0.   ] outer N/E x1E6 211.184 inner 66.859 pad Y -10.4
+ends [ 0.49906 -0.03293] tipforce x1E6 [172.661  -0.   ] outer N/E x1E6 252.646 inner 79.985 pad Y -10.4
+ends [ 0.99906 -0.06617] tipforce x1E6 [229.333   0.   ] outer N/E x1E6 335.571 inner 106.239 pad Y -10.4
+Side left width 2.54 mesh 0.12
+A 0.12 vertices 21484 triangles 41213 contacts 606
+ends [0. 0.] tipforce x1E6 [  21.272 -663.803] outer N/E x1E6 129.48 inner 772.011 pad Y -10.3617
+ends [-0.001    0.00258] tipforce x1E6 [0. 0.] outer N/E x1E6 128.3 inner 128.3 pad Y -10.3617
+ends [ 0.049   -0.00279] tipforce x1E6 [92.879  0.   ] outer N/E x1E6 136.189 inner 43.31 pad Y -10.3617
+ends [ 0.099   -0.00619] tipforce x1E6 [98.358  0.   ] outer N/E x1E6 144.223 inner 45.865 pad Y -10.3617
+ends [ 0.249   -0.01641] tipforce x1E6 [114.796   0.   ] outer N/E x1E6 168.325 inner 53.53 pad Y -10.3617
+ends [ 0.499   -0.03343] tipforce x1E6 [142.192   0.   ] outer N/E x1E6 208.496 inner 66.305 pad Y -10.3617
+ends [ 0.999   -0.06749] tipforce x1E6 [196.984   0.   ] outer N/E x1E6 288.838 inner 91.855 pad Y -10.3617
+C 0.12 vertices 22751 triangles 43757 contacts 622
+ends [0. 0.] tipforce x1E6 [  -14.653 -1091.061] outer N/E x1E6 168.611 inner 1274.325 pad Y -10.4
+ends [-0.00105  0.00278] tipforce x1E6 [-0.  0.] outer N/E x1E6 167.298 inner 167.298 pad Y -10.4
+ends [ 0.04895 -0.00291] tipforce x1E6 [119.415   0.   ] outer N/E x1E6 174.734 inner 55.319 pad Y -10.4
+ends [ 0.09895 -0.00623] tipforce x1E6 [124.623   0.   ] outer N/E x1E6 182.355 inner 57.732 pad Y -10.4
+ends [ 0.24895 -0.01619] tipforce x1E6 [140.248   0.   ] outer N/E x1E6 205.219 inner 64.97 pad Y -10.4
+ends [ 0.49895 -0.03278] tipforce x1E6 [166.29   0.  ] outer N/E x1E6 243.324 inner 77.034 pad Y -10.4
+ends [ 0.99895 -0.06598] tipforce x1E6 [218.373  -0.   ] outer N/E x1E6 319.535 inner 101.162 pad Y -10.4
+Side right width 2.54 mesh 0.12
+A 0.12 vertices 21690 triangles 41695 contacts 606
+ends [0. 0.] tipforce x1E6 [  24.813 -623.524] outer N/E x1E6 131.028 inner 729.74 pad Y -10.3617
+ends [-0.00094  0.00243] tipforce x1E6 [0. 0.] outer N/E x1E6 129.949 inner 129.949 pad Y -10.3617
+ends [ 0.04906 -0.00283] tipforce x1E6 [94.078  0.   ] outer N/E x1E6 137.947 inner 43.869 pad Y -10.3617
+ends [ 0.09906 -0.00624] tipforce x1E6 [99.628 -0.   ] outer N/E x1E6 146.085 inner 46.457 pad Y -10.3617
+ends [ 0.24906 -0.01646] tipforce x1E6 [116.277   0.   ] outer N/E x1E6 170.497 inner 54.221 pad Y -10.3617
+ends [ 0.49906 -0.0335 ] tipforce x1E6 [144.025   0.   ] outer N/E x1E6 211.184 inner 67.16 pad Y -10.3617
+ends [ 0.99906 -0.06758] tipforce x1E6 [199.521   0.   ] outer N/E x1E6 292.559 inner 93.038 pad Y -10.3617
+C 0.12 vertices 23873 triangles 46060 contacts 622
+ends [0. 0.] tipforce x1E6 [ 1.100000e-02 -1.005087e+03] outer N/E x1E6 183.275 inner 1188.351 pad Y -10.4
+ends [-0.001    0.00261] tipforce x1E6 [0. 0.] outer N/E x1E6 182.042 inner 182.042 pad Y -10.4
+ends [ 0.049 -0.003] tipforce x1E6 [129.941   0.   ] outer N/E x1E6 190.136 inner 60.195 pad Y -10.4
+ends [ 0.099   -0.00633] tipforce x1E6 [135.608  -0.   ] outer N/E x1E6 198.429 inner 62.821 pad Y -10.4
+ends [ 0.249  -0.0163] tipforce x1E6 [152.61  -0.  ] outer N/E x1E6 223.307 inner 70.697 pad Y -10.4
+ends [ 0.499   -0.03291] tipforce x1E6 [180.946  -0.   ] outer N/E x1E6 264.769 inner 83.823 pad Y -10.4
+ends [ 0.999   -0.06615] tipforce x1E6 [237.618  -0.   ] outer N/E x1E6 347.694 inner 110.077 pad Y -10.4
+Side left width 2.59 mesh 0.12
+A 0.12 vertices 21484 triangles 41213 contacts 606
+ends [0. 0.] tipforce x1E6 [  23.225 -724.748] outer N/E x1E6 141.367 inner 842.89 pad Y -10.3617
+ends [-0.00109  0.00282] tipforce x1E6 [0. 0.] outer N/E x1E6 140.079 inner 140.079 pad Y -10.3617
+ends [ 0.04891 -0.00273] tipforce x1E6 [100.903   0.   ] outer N/E x1E6 147.955 inner 47.052 pad Y -10.3617
+ends [ 0.09891 -0.00613] tipforce x1E6 [106.382   0.   ] outer N/E x1E6 155.989 inner 49.607 pad Y -10.3617
+ends [ 0.24891 -0.01635] tipforce x1E6 [122.82   0.  ] outer N/E x1E6 180.091 inner 57.272 pad Y -10.3617
+ends [ 0.49891 -0.03338] tipforce x1E6 [150.216   0.   ] outer N/E x1E6 220.262 inner 70.047 pad Y -10.3617
+ends [ 0.99891 -0.06743] tipforce x1E6 [205.008   0.   ] outer N/E x1E6 300.604 inner 95.596 pad Y -10.3617
+C 0.12 vertices 22751 triangles 43757 contacts 622
+ends [0. 0.] tipforce x1E6 [  -15.63  -1163.799] outer N/E x1E6 179.851 inner 1359.28 pad Y -10.4
+ends [-0.00112  0.00297] tipforce x1E6 [0. 0.] outer N/E x1E6 178.451 inner 178.451 pad Y -10.4
+ends [ 0.04888 -0.00288] tipforce x1E6 [127.029   0.   ] outer N/E x1E6 185.875 inner 58.846 pad Y -10.4
+ends [ 0.09888 -0.0062 ] tipforce x1E6 [132.237   0.   ] outer N/E x1E6 193.496 inner 61.259 pad Y -10.4
+ends [ 0.24888 -0.01616] tipforce x1E6 [147.862  -0.   ] outer N/E x1E6 216.36 inner 68.497 pad Y -10.4
+ends [ 0.49888 -0.03276] tipforce x1E6 [173.904   0.   ] outer N/E x1E6 254.465 inner 80.561 pad Y -10.4
+ends [ 0.99888 -0.06595] tipforce x1E6 [225.987  -0.   ] outer N/E x1E6 330.676 inner 104.689 pad Y -10.4
+Side right width 2.59 mesh 0.12
+A 0.12 vertices 21690 triangles 41695 contacts 606
+ends [0. 0.] tipforce x1E6 [  27.091 -680.771] outer N/E x1E6 143.058 inner 796.738 pad Y -10.3617
+ends [-0.00103  0.00265] tipforce x1E6 [0. 0.] outer N/E x1E6 141.88 inner 141.88 pad Y -10.3617
+ends [ 0.04897 -0.00278] tipforce x1E6 [102.206   0.   ] outer N/E x1E6 149.865 inner 47.659 pad Y -10.3617
+ends [ 0.09897 -0.00618] tipforce x1E6 [107.756   0.   ] outer N/E x1E6 158.003 inner 50.247 pad Y -10.3617
+ends [ 0.24897 -0.01641] tipforce x1E6 [124.404   0.   ] outer N/E x1E6 182.415 inner 58.011 pad Y -10.3617
+ends [ 0.49897 -0.03345] tipforce x1E6 [152.153   0.   ] outer N/E x1E6 223.102 inner 70.95 pad Y -10.3617
+ends [ 0.99897 -0.06752] tipforce x1E6 [207.649  -0.   ] outer N/E x1E6 304.477 inner 96.828 pad Y -10.3617
+C 0.12 vertices 23873 triangles 46060 contacts 622
+ends [0. 0.] tipforce x1E6 [ 1.200000e-02 -1.072093e+03] outer N/E x1E6 195.494 inner 1267.574 pad Y -10.4
+ends [-0.00107  0.00279] tipforce x1E6 [0. 0.] outer N/E x1E6 194.178 inner 194.178 pad Y -10.4
+ends [ 0.04893 -0.00298] tipforce x1E6 [138.226  -0.   ] outer N/E x1E6 202.259 inner 64.033 pad Y -10.4
+ends [ 0.09893 -0.00631] tipforce x1E6 [143.893  -0.   ] outer N/E x1E6 210.552 inner 66.659 pad Y -10.4
+ends [ 0.24893 -0.01628] tipforce x1E6 [160.895  -0.   ] outer N/E x1E6 235.429 inner 74.535 pad Y -10.4
+ends [ 0.49893 -0.03289] tipforce x1E6 [189.231  -0.   ] outer N/E x1E6 276.892 inner 87.661 pad Y -10.4
+ends [ 0.99893 -0.06612] tipforce x1E6 [245.903  -0.   ] outer N/E x1E6 359.817 inner 113.915 pad Y -10.4
+Side left width 2.54 mesh 0.08
+A 0.08 vertices 48195 triangles 93776 contacts 908
+ends [0. 0.] tipforce x1E6 [  21.183 -660.792] outer N/E x1E6 129.03 inner 768.639 pad Y -10.3617
+ends [-0.001    0.00259] tipforce x1E6 [-0. -0.] outer N/E x1E6 127.854 inner 127.854 pad Y -10.3617
+ends [ 0.049   -0.00279] tipforce x1E6 [92.556  0.   ] outer N/E x1E6 135.715 inner 43.159 pad Y -10.3617
+ends [ 0.099   -0.00619] tipforce x1E6 [98.016 -0.   ] outer N/E x1E6 143.721 inner 45.705 pad Y -10.3617
+ends [ 0.249   -0.01641] tipforce x1E6 [114.396  -0.   ] outer N/E x1E6 167.74 inner 53.344 pad Y -10.3617
+ends [ 0.499   -0.03344] tipforce x1E6 [141.697   0.   ] outer N/E x1E6 207.771 inner 66.074 pad Y -10.3617
+ends [ 0.999   -0.06749] tipforce x1E6 [196.299   0.   ] outer N/E x1E6 287.834 inner 91.535 pad Y -10.3617
+C 0.08 vertices 50945 triangles 99286 contacts 929
+ends [0. 0.] tipforce x1E6 [  -14.422 -1076.156] outer N/E x1E6 166.893 inner 1257.47 pad Y -10.4
+ends [-0.00105  0.00276] tipforce x1E6 [-0.  0.] outer N/E x1E6 165.604 inner 165.604 pad Y -10.4
+ends [ 0.04895 -0.00292] tipforce x1E6 [118.206   0.   ] outer N/E x1E6 172.965 inner 54.759 pad Y -10.4
+ends [ 0.09895 -0.00624] tipforce x1E6 [123.362   0.   ] outer N/E x1E6 180.509 inner 57.148 pad Y -10.4
+ends [ 0.24895 -0.0162 ] tipforce x1E6 [138.829   0.   ] outer N/E x1E6 203.141 inner 64.312 pad Y -10.4
+ends [ 0.49895 -0.0328 ] tipforce x1E6 [164.606   0.   ] outer N/E x1E6 240.861 inner 76.254 pad Y -10.4
+ends [ 0.99895 -0.06599] tipforce x1E6 [216.162   0.   ] outer N/E x1E6 316.3 inner 100.137 pad Y -10.4
+Side right width 2.54 mesh 0.08
+A 0.08 vertices 48680 triangles 94856 contacts 908
+ends [0. 0.] tipforce x1E6 [  24.822 -620.473] outer N/E x1E6 130.603 inner 726.254 pad Y -10.3617
+ends [-0.00094  0.00242] tipforce x1E6 [ 0. -0.] outer N/E x1E6 129.531 inner 129.531 pad Y -10.3617
+ends [ 0.04906 -0.00283] tipforce x1E6 [93.776 -0.   ] outer N/E x1E6 137.504 inner 43.728 pad Y -10.3617
+ends [ 0.09906 -0.00624] tipforce x1E6 [99.308 -0.   ] outer N/E x1E6 145.616 inner 46.308 pad Y -10.3617
+ends [ 0.24906 -0.01646] tipforce x1E6 [115.903  -0.   ] outer N/E x1E6 169.949 inner 54.046 pad Y -10.3617
+ends [ 0.49906 -0.0335 ] tipforce x1E6 [143.562  -0.   ] outer N/E x1E6 210.506 inner 66.944 pad Y -10.3617
+ends [ 0.99906 -0.06758] tipforce x1E6 [198.88  -0.  ] outer N/E x1E6 291.619 inner 92.739 pad Y -10.3617
+C 0.08 vertices 53355 triangles 104194 contacts 929
+ends [0. 0.] tipforce x1E6 [ 2.40000e-02 -9.93445e+02] outer N/E x1E6 181.358 inner 1174.779 pad Y -10.4
+ends [-0.001    0.00259] tipforce x1E6 [-0. -0.] outer N/E x1E6 180.147 inner 180.147 pad Y -10.4
+ends [ 0.049   -0.00301] tipforce x1E6 [128.589  -0.   ] outer N/E x1E6 188.159 inner 59.569 pad Y -10.4
+ends [ 0.099   -0.00634] tipforce x1E6 [134.198   0.   ] outer N/E x1E6 196.365 inner 62.167 pad Y -10.4
+ends [ 0.249   -0.01631] tipforce x1E6 [151.022  -0.   ] outer N/E x1E6 220.983 inner 69.961 pad Y -10.4
+ends [ 0.499   -0.03292] tipforce x1E6 [179.063  -0.   ] outer N/E x1E6 262.014 inner 82.951 pad Y -10.4
+ends [ 0.999   -0.06616] tipforce x1E6 [235.145   0.   ] outer N/E x1E6 344.076 inner 108.931 pad Y -10.4

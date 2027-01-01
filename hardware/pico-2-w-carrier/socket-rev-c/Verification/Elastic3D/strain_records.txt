@@ -1,0 +1,48 @@
+STL SHA-256 ea33736beccbe180a17df2b415b08274e08ee8daf939a8080ba30862db6459b1
+input_A.stl.gz right 0.48 0.6 nodes 13986 thickness 4.8
+elements 20824 DOF 41766 assembly s 0.5
+factor s 2.94
+3D free-roll contact, equilibrium then 0.50 mm splay
+Tensile centroid strain root max_pct 0.18781 p99_pct 0.16765
+Tensile centroid strain pocket max_pct 0.0456 p99_pct 0.04314
+tip/USB/roll [-0.0009994  0.0025694  0.       ] N/E*1e6 grip 142.2031 tip -0.0 contacts 77 pad Y -10.3617 C1 deltaZ envelope [-0.00018  0.00041] s 6.15
+tip/USB/roll [ 0.4990006 -0.0334149  0.       ] N/E*1e6 grip 231.0936 tip 157.6026 contacts 18 pad Y -10.3617 C1 deltaZ envelope [-0.0003   0.00066] s 6.46
+3D upright contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.0009994  0.0025694  0.       ] N/E*1e6 grip 142.2031 tip -0.0 contacts 77 pad Y -10.3617 C1 deltaZ envelope [-0.00018  0.00041] s 6.5
+tip/USB/roll [ 0.4990006 -0.0334149  0.       ] N/E*1e6 grip 231.0936 tip 157.6026 contacts 18 pad Y -10.3617 C1 deltaZ envelope [-0.0003   0.00066] s 6.55
+STL SHA-256 ea33736beccbe180a17df2b415b08274e08ee8daf939a8080ba30862db6459b1
+input_A.stl.gz left 0.48 0.6 nodes 14094 thickness 4.8
+elements 20720 DOF 42090 assembly s 0.32
+factor s 2.31
+3D free-roll contact, equilibrium then 0.50 mm splay
+Tensile centroid strain root max_pct 0.18599 p99_pct 0.16601
+Tensile centroid strain pocket max_pct 0.04515 p99_pct 0.04272
+tip/USB/roll [-0.0010271  0.0026534  0.       ] N/E*1e6 grip 140.8087 tip 0.0 contacts 75 pad Y -10.3617 C1 deltaZ envelope [-0.00018  0.00041] s 5.59
+tip/USB/roll [ 0.4989729 -0.0333567  0.       ] N/E*1e6 grip 228.8261 tip 156.0561 contacts 18 pad Y -10.3617 C1 deltaZ envelope [-0.00031  0.00065] s 5.97
+3D upright contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.0010271  0.0026534  0.       ] N/E*1e6 grip 140.8087 tip 0.0 contacts 75 pad Y -10.3617 C1 deltaZ envelope [-0.00018  0.00041] s 6.01
+tip/USB/roll [ 0.4989729 -0.0333567  0.       ] N/E*1e6 grip 228.8261 tip 156.0561 contacts 18 pad Y -10.3617 C1 deltaZ envelope [-0.00031  0.00065] s 6.05
+STL SHA-256 fbbeb8e1cffdee2a111cafa0230b072a60d045905c57dcc94d9165242c1ffc29
+input_C.stl.gz right 0.48 0.6 nodes 19334 thickness 6.8
+elements 29897 DOF 57747 assembly s 0.58
+factor s 5.05
+3D free-roll contact, equilibrium then 0.50 mm splay
+Tensile centroid strain root max_pct 0.35054 p99_pct 0.20945
+Tensile centroid strain pocket max_pct 0.0718 p99_pct 0.05537
+tip/USB/roll [-1.1814e-03  3.1253e-03  3.6500e-05] N/E*1e6 grip 221.6736 tip -0.0 contacts 92 pad Y -10.4 C1 deltaZ envelope [-0.00017  0.0009 ] s 10.24
+tip/USB/roll [ 0.4988186 -0.0291986  0.0011351] N/E*1e6 grip 322.1345 tip 220.1498 contacts 13 pad Y -10.4 C1 deltaZ envelope [-0.00176  0.00222] s 10.41
+3D upright contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.0011867  0.0030795  0.       ] N/E*1e6 grip 221.6914 tip 0.0 contacts 109 pad Y -10.4 C1 deltaZ envelope [-0.00014  0.00099] s 12.22
+tip/USB/roll [ 0.4988133 -0.0327725  0.       ] N/E*1e6 grip 322.4072 tip 220.3362 contacts 16 pad Y -10.4 C1 deltaZ envelope [-0.00025  0.00139] s 12.55
+STL SHA-256 fbbeb8e1cffdee2a111cafa0230b072a60d045905c57dcc94d9165242c1ffc29
+input_C.stl.gz left 0.48 0.6 nodes 19560 thickness 6.8
+elements 30129 DOF 58425 assembly s 0.51
+factor s 4.28
+3D free-roll contact, equilibrium then 0.50 mm splay
+Tensile centroid strain root max_pct 0.33472 p99_pct 0.21085
+Tensile centroid strain pocket max_pct 0.02697 p99_pct 0.02607
+tip/USB/roll [-0.001234  0.003239 -0.      ] N/E*1e6 grip 209.0364 tip -0.0 contacts 108 pad Y -10.4 C1 deltaZ envelope [-0.00014  0.00041] s 10.63
+tip/USB/roll [ 0.498766  -0.0326476 -0.       ] N/E*1e6 grip 303.9993 tip 207.7561 contacts 20 pad Y -10.4 C1 deltaZ envelope [-0.00021  0.00058] s 11.0
+3D upright contact, equilibrium then 0.50 mm splay
+tip/USB/roll [-0.001234  0.003239  0.      ] N/E*1e6 grip 209.0364 tip -0.0 contacts 108 pad Y -10.4 C1 deltaZ envelope [-0.00014  0.00041] s 11.05
+tip/USB/roll [ 0.498766  -0.0326476  0.       ] N/E*1e6 grip 303.9993 tip 207.7561 contacts 20 pad Y -10.4 C1 deltaZ envelope [-0.00021  0.00058] s 11.09
